@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1041361477781",
+    "project_id": "fir-kotline-31806",
+    "storage_bucket": "fir-kotline-31806.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1041361477781:android:7a3abf04d9261c816cfb9c",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbU_7azI9GsBCG8zfoWPiHmCfdJ7ZJ_fA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
